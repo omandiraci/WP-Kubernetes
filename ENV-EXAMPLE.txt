@@ -1,0 +1,22 @@
+# WordPress ve MySQL için Environment Variables
+# Bu değerleri secrets.yaml dosyasına girmeniz gerekir
+
+# MySQL Veritabanı Ayarları
+MYSQL_DATABASE=wordpress
+MYSQL_USER=wpuser
+MYSQL_PASSWORD=your-secure-password-here
+
+# WordPress Veritabanı Bağlantı Ayarları
+WORDPRESS_DB_HOST=mysql-service
+WORDPRESS_DB_USER=wpuser
+WORDPRESS_DB_PASSWORD=your-secure-password-here
+WORDPRESS_DB_NAME=wordpress
+
+# KULLANIM:
+# 1. secrets.yaml dosyasını açın
+# 2. stringData bölümündeki boş değerleri yukarıdaki değerlerle doldurun
+# 3. Güvenli bir şifre kullanmayı unutmayın!
+
+# Not: MYSQL_RANDOM_ROOT_PASSWORD otomatik olarak ayarlanır
+
+
